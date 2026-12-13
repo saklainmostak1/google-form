@@ -1,0 +1,691 @@
+.modern-admin-header {
+    width: 100%;
+    min-height: 72px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+
+    box-shadow:
+        0 2px 12px rgba(0, 0, 0, 0.04);
+
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+
+/* =========================================================
+   HEADER INNER
+========================================================= */
+
+.modern-header-inner {
+    width: 100%;
+    min-height: 72px;
+
+    padding: 0 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+/* =========================================================
+   LEFT
+========================================================= */
+
+.modern-header-left {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   COMPANY BRAND
+========================================================= */
+
+.modern-company-brand {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    cursor: pointer;
+
+    padding: 5px 8px;
+
+    border-radius: 14px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.modern-company-brand:hover {
+    background: rgba(66, 103, 178, 0.06);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   COMPANY LOGO
+========================================================= */
+
+.modern-company-logo-wrapper {
+    width: 46px;
+    height: 46px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f4f7fb;
+
+    border: 1px solid #e4eaf2;
+
+    border-radius: 13px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+
+.modern-company-logo {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    padding: 4px;
+
+    display: block;
+}
+
+
+/* =========================================================
+   LOGO SKELETON
+========================================================= */
+
+.modern-logo-skeleton {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        90deg,
+        #f1f3f6 25%,
+        #e4e8ed 50%,
+        #f1f3f6 75%
+    );
+
+    background-size: 200% 100%;
+
+    animation: modernSkeleton 1.5s infinite;
+}
+
+@keyframes modernSkeleton {
+
+    0% {
+        background-position: 200% 0;
+    }
+
+    100% {
+        background-position: -200% 0;
+    }
+
+}
+
+
+/* =========================================================
+   COMPANY INFO
+========================================================= */
+
+.modern-company-info {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+
+.modern-company-name {
+    margin: 0;
+
+    max-width: 420px;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+    color: #1d2939;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.2px;
+}
+
+
+.modern-company-subtitle {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    margin-top: 4px;
+
+    color: #667085;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.7px;
+}
+
+
+/* =========================================================
+   STATUS DOT
+========================================================= */
+
+.modern-status-dot {
+    width: 7px;
+    height: 7px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+
+    background: #22c55e;
+
+    box-shadow:
+        0 0 0 3px rgba(34, 197, 94, 0.12);
+}
+
+
+/* =========================================================
+   RIGHT SECTION
+========================================================= */
+
+.modern-header-right {
+    display: flex;
+    align-items: center;
+
+    margin-left: auto;
+}
+
+
+.modern-header-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+/* =========================================================
+   HEADER ICON BUTTON
+========================================================= */
+
+.modern-header-icon-btn {
+    width: 40px;
+    height: 40px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #e7ebf0;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: #667085;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+        all 0.2s ease;
+}
+
+
+.modern-header-icon-btn:hover {
+    background: #f5f8fc;
+
+    border-color: #d6dfeb;
+
+    color: #4267b2;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.07);
+}
+
+
+.modern-header-icon-btn:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   NOTIFICATION DOT
+========================================================= */
+
+.modern-notification-dot {
+    width: 7px;
+    height: 7px;
+
+    position: absolute;
+
+    top: 8px;
+    right: 8px;
+
+    border: 2px solid #ffffff;
+
+    border-radius: 50%;
+
+    background: #ef4444;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.modern-header-divider {
+    width: 1px;
+    height: 30px;
+
+    margin: 0 8px;
+
+    background: #e6eaf0;
+}
+
+
+/* =========================================================
+   WEBSITE BUTTON
+========================================================= */
+
+.modern-website-btn {
+    min-height: 40px;
+
+    padding: 0 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    border: 1px solid #dbe4f0;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: #198754 !important;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    text-decoration: none !important;
+
+    transition:
+        all 0.2s ease;
+}
+
+
+.modern-website-btn svg {
+    font-size: 15px;
+}
+
+
+.modern-website-btn:hover {
+    background: #198754;
+
+    border-color: #198754;
+
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 16px rgba(25, 135, 84, 0.20);
+}
+
+
+/* =========================================================
+   MOBILE SIDEBAR BUTTON
+========================================================= */
+
+.modern-mobile-menu-btn {
+    width: 42px;
+    height: 42px;
+
+    margin-right: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #4267b2;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 14px rgba(66, 103, 178, 0.25);
+
+    transition: all 0.2s ease;
+}
+
+
+.modern-mobile-menu-btn:hover {
+    background: #34579e;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   MOBILE NAVBAR BUTTON
+========================================================= */
+
+.modern-mobile-navbar-btn {
+    width: 42px;
+    height: 42px;
+
+    margin-left: 8px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #1d2939;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+.modern-mobile-navbar-btn:hover {
+    background: #111827;
+}
+
+
+/* =========================================================
+   MOBILE COLLAPSE
+========================================================= */
+
+.modern-mobile-collapse {
+    border-top: 1px solid #edf0f4;
+
+    background: #ffffff;
+}
+
+
+.modern-mobile-menu {
+    padding: 10px 15px 15px;
+}
+
+
+/* =========================================================
+   MOBILE WEBSITE
+========================================================= */
+
+.modern-mobile-website,
+.modern-mobile-action {
+    width: 100%;
+
+    min-height: 48px;
+
+    margin-bottom: 6px;
+
+    padding: 0 13px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    border: 1px solid #edf0f4;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    color: #344054 !important;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    text-decoration: none !important;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+.modern-mobile-website:hover,
+.modern-mobile-action:hover {
+    background: #f7f9fc;
+
+    border-color: #dce4ee;
+
+    color: #4267b2 !important;
+}
+
+
+/* =========================================================
+   MOBILE ICON
+========================================================= */
+
+.modern-mobile-menu-icon {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    background: #f1f5f9;
+
+    color: #4267b2;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   MOBILE ARROW
+========================================================= */
+
+.modern-mobile-arrow {
+    margin-left: auto;
+
+    color: #98a2b3;
+
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   MOBILE COUNT
+========================================================= */
+
+.modern-mobile-count {
+    min-width: 22px;
+    height: 22px;
+
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #f04438;
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 991.98px) {
+
+    .modern-admin-header {
+        min-height: 65px;
+    }
+
+    .modern-header-inner {
+        min-height: 65px;
+
+        padding: 0 12px;
+    }
+
+    .modern-company-logo-wrapper {
+        width: 42px;
+        height: 42px;
+    }
+
+    .modern-company-name {
+        max-width: 260px;
+
+        font-size: 16px;
+    }
+
+    .modern-company-subtitle {
+        font-size: 10px;
+    }
+
+}
+
+
+@media (max-width: 575.98px) {
+
+    .modern-header-inner {
+        padding: 0 10px;
+
+        gap: 8px;
+    }
+
+    .modern-company-brand {
+        gap: 9px;
+
+        padding: 3px;
+    }
+
+    .modern-company-logo-wrapper {
+        width: 39px;
+        height: 39px;
+
+        border-radius: 10px;
+    }
+
+    .modern-company-name {
+        max-width: 170px;
+
+        font-size: 14px;
+    }
+
+    .modern-company-subtitle {
+        margin-top: 2px;
+
+        font-size: 8px;
+
+        letter-spacing: 0.4px;
+    }
+
+    .modern-status-dot {
+        width: 5px;
+        height: 5px;
+    }
+
+    .modern-mobile-menu-btn,
+    .modern-mobile-navbar-btn {
+        width: 38px;
+        height: 38px;
+
+        font-size: 15px;
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .modern-company-name {
+        max-width: 125px;
+
+        font-size: 13px;
+    }
+
+    .modern-company-subtitle {
+        font-size: 7px;
+    }
+
+    .modern-mobile-menu-btn,
+    .modern-mobile-navbar-btn {
+        width: 36px;
+        height: 36px;
+    }
+
+}
